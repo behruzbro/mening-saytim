@@ -1,0 +1,73 @@
+/* styles.css - Qo'shimcha stillar */
+
+body { 
+  font-family: 'Segoe UI', system-ui, sans-serif; 
+  transition: background-color 0.3s; 
+}
+
+.hero-bg {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), 
+              url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+}
+
+.book-card { 
+  transition: all 0.3s ease; 
+  cursor: pointer;
+}
+
+.book-card:hover { 
+  transform: translateY(-10px); 
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.2);
+}
+
+.nav-link { 
+  position: relative; 
+}
+
+.nav-link:after {
+  content: ''; 
+  position: absolute; 
+  bottom: -2px; 
+  left: 0; 
+  width: 0; 
+  height: 2px;
+  background: #6366f1; 
+  transition: width 0.3s;
+}
+
+.nav-link:hover:after { 
+  width: 100%; 
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Qo'shimcha responsive stillar */
+@media (max-width: 768px) {
+  .hero-bg h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-bg p {
+    font-size: 1.2rem;
+  }
+}
+
+/* Scrollbar stillari */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6366f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4f46e5;
+}
